@@ -1,0 +1,27 @@
+* {
+    color:bisque;
+}
+
+h1 {
+    color:blue;
+}
+
+h2 {
+    color:goldenrod;
+}
+button {
+    color:black;
+    background-color: azure;
+}
+
+body {
+    background-color: #ff0000;
+}
+
+#headingone{
+     color:aqua;
+}
+
+.myclass{
+    color:magenta;
+}

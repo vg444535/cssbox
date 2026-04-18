@@ -1,0 +1,23 @@
+#one{
+    color:red;
+    background-color:burlywood;
+    text-align: center;
+    text-decoration: underline;
+}
+p{
+   text-align: left;
+  line-height: normal;
+    text-transform: capitalize;
+}
+/* start=left */
+/* end=right */
+a{
+    text-decoration: none;
+}
+
+#h2{
+    font-weight: normal;
+}
+#h4{
+    font-weight: bolder;
+}

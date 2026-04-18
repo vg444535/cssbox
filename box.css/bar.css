@@ -1,0 +1,20 @@
+*{
+    padding:0px;
+    margin:0px;
+    color:azure
+}
+#navigation{
+    height:60px;
+    background-color: black;
+
+}
+button{
+    background-color: gold;
+}
+#logo{
+    height:25px;
+    color:darkgoldenrod;
+}
+a{
+      margin-right: 200px;
+}
